@@ -310,6 +310,28 @@ const pageToChapterMap = {
     "154": "chapter66",
     "155": "chapter66",
 
+
+    // 67 Stehen/stellen, sitzen/setzen, liegen/legen und hängen (Positions- und Direktionsverben)
+    "156": "chapter67",
+    "157": "chapter67",
+
+    // ==========================================
+    // ABSCHNITT: NOMEN 2 (SEITE 160 - 168)
+    // ==========================================
+
+    // 71 Alles Gute! (Adjektive als neutrale Nomen)
+    "166": "chapter71",
+    "167": "chapter71",
+
+    // ==========================================
+    // ABSCHNITT: SÄTZE UND SATZVERBINDUNGEN 2 (SEITE 170 - 190)
+    // ==========================================
+
+    // 73 Es ist schön, ein Fest zu feiern. (Infinitiv mit zu)
+    "172": "chapter73",
+    "173": "chapter73",
+
+
     // ==========================================
     // ABSCHNITT: NOMEN 2 (SEITE 160 - 168)
     // ==========================================
