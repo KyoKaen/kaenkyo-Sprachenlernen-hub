@@ -311,6 +311,14 @@ const pageToChapterMap = {
     "155": "chapter66",
 
     // ==========================================
+    // ABSCHNITT: NOMEN 2 (SEITE 160 - 168)
+    // ==========================================
+
+    // 71 Alles Gute! (Adjektive als neutrale Nomen)
+    "166": "chapter71",
+    "167": "chapter71",
+    
+    // ==========================================
     // ABSCHNITT: NEBENSÄTZE 2 (SEITE 180 - ...)
     // ==========================================
 
