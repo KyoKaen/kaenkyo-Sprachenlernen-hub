@@ -327,18 +327,17 @@ const pageToChapterMap = {
     // ABSCHNITT: SÄTZE UND SATZVERBINDUNGEN 2 (SEITE 170 - 190)
     // ==========================================
 
+    // 72 Wissen Sie, ob ...? (Indirekte Fragen)
+    "170": "chapter72",
+    "171": "chapter72",
+
     // 73 Es ist schön, ein Fest zu feiern. (Infinitiv mit zu)
     "172": "chapter73",
     "173": "chapter73",
 
-
-    // ==========================================
-    // ABSCHNITT: NOMEN 2 (SEITE 160 - 168)
-    // ==========================================
-
-    // 71 Alles Gute! (Adjektive als neutrale Nomen)
-    "166": "chapter71",
-    "167": "chapter71",
+    // 74 Ich will singen, lass mich singen! (Infinitiv ohne zu)
+    "174": "chapter74",
+    "175": "chapter74",
     
     // ==========================================
     // ABSCHNITT: NEBENSÄTZE 2 (SEITE 180 - ...)
